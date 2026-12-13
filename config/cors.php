@@ -13,6 +13,7 @@ return [
     'allowed_origins_patterns' => [
         '#^http://localhost:\d+$#',
         '#^http://127\.0\.0\.1:\d+$#',
+        '#^https://instivra[a-z0-9-]*\.vercel\.app$#',
     ],
 
     'allowed_headers' => ['*'],
